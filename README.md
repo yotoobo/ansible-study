@@ -1,3 +1,5 @@
+
+
 # Ansible study
 
 ### 准备工具
@@ -37,7 +39,12 @@ ansible test -m ping
 
 4. 在本机部署个web环境(nginx + php)
 
-`$ ansible-playbook site.yml`
+```
+cd /vagrant/
+ansible-playbook site.yml
+```
+
+>NOTE: 请确保在仓库根目录执行，以便 Ansible 正确加载 `ansible.cfg` 和角色文件。
 
 >Note: site.yml中已经预定义好是安装nginx+php环境
 
